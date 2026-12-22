@@ -1,4 +1,6 @@
 # OtaKit
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-otakit-otakit-0c613e1e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-otakit-otakit-0c613e1e)
+
 
 Fully open-source, self-hostable over-the-air update framework for Capacitor apps. Release updates directly to your Capacitor app without app store reviews.
 
